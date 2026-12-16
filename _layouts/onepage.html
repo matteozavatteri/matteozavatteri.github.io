@@ -1,0 +1,96 @@
+<!doctype html>
+{% comment %}
+  The whole site is one page: the home page shows the sections listed in
+  _data/sections.yml (each one is _includes/sections/<id>.md). Any other page
+  using this layout (the 404 page) shows its own content, with the same left
+  column, whose menu then points to the sections of the home page.
+{% endcomment %}
+{% assign a = site.author %}
+{% assign home = false %}{% if page.url == "/" %}{% assign home = true %}{% endif %}
+{% if home %}{% assign base = "" %}{% else %}{% assign base = "/" | relative_url %}{% endif %}
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% unless home %}{{ page.title }} - {% endunless %}{{ site.title }}</title>
+  <meta name="description" content="{{ a.name }}, {{ a.bio }} at {{ a.employer }}">
+  <link rel="canonical" href="{{ page.url | absolute_url }}">
+  <link rel="stylesheet" href="{{ '/assets/css/onepage.css' | relative_url }}">
+</head>
+<body>
+<div class="page">
+
+  <aside class="side">
+    <img class="side__photo" src="{{ '/images/' | append: a.avatar | relative_url }}" alt="{{ a.name }}">
+    <div class="side__name">{{ a.name }}</div>
+    <div class="side__role">{{ a.bio }}, {{ a.employer }}<br>{{ a.location }}</div>
+
+    <nav class="side__nav" aria-label="Sections">
+      <ul>
+        {% for s in site.data.sections %}
+        <li><a href="{{ base }}#{{ s.id }}">{{ s.title }}</a></li>
+        {% endfor %}
+      </ul>
+    </nav>
+
+    <ul class="side__links">
+      {% if a.email %}<li><a href="mailto:{{ a.email }}">Email</a></li>{% endif %}
+      {% if a.googlescholar %}<li><a href="{{ a.googlescholar }}">Google Scholar</a></li>{% endif %}
+      {% if a.orcid %}<li><a href="{{ a.orcid }}">ORCID</a></li>{% endif %}
+      {% if a.scopus %}<li><a href="{{ a.scopus }}">Scopus</a></li>{% endif %}
+      {% if a.github %}<li><a href="https://github.com/{{ a.github }}">GitHub</a></li>{% endif %}
+      {% if a.linkedin %}<li><a href="https://www.linkedin.com/in/{{ a.linkedin }}">LinkedIn</a></li>{% endif %}
+    </ul>
+  </aside>
+
+  <main class="main">
+    {% if home %}
+    {% for s in site.data.sections %}
+    <section id="{{ s.id }}" class="section">
+      <h2>{{ s.title }}</h2>
+      {% capture inc %}sections/{{ s.id }}.md{% endcapture %}
+      {% capture md %}{% include {{ inc }} %}{% endcapture %}
+      {{ md | markdownify }}
+    </section>
+    {% endfor %}
+    {% else %}
+    <section class="section">
+      {{ content }}
+    </section>
+    {% endif %}
+    <footer class="foot">&copy; {{ site.time | date: '%Y' }} {{ a.name }}</footer>
+  </main>
+
+</div>
+
+{% if home %}
+<script>
+// Highlight the menu link of the section currently in view.
+(function () {
+  var links = {};
+  document.querySelectorAll('.side__nav a').forEach(function (l) {
+    links[l.getAttribute('href').split('#')[1]] = l;
+  });
+  var current = null;
+  function setActive(id) {
+    if (id === current || !links[id]) return;
+    if (current) links[current].classList.remove('is-active');
+    links[id].classList.add('is-active');
+    current = id;
+  }
+  var sections = Array.prototype.slice.call(document.querySelectorAll('.section'));
+  function update() {
+    var y = window.scrollY + window.innerHeight * 0.25;
+    var id = sections[0].id;
+    sections.forEach(function (s) { if (s.offsetTop <= y) id = s.id; });
+    if (window.innerHeight + window.scrollY >= document.body.scrollHeight - 2) id = sections[sections.length - 1].id;
+    setActive(id);
+  }
+  window.addEventListener('scroll', update, { passive: true });
+  window.addEventListener('resize', update);
+  update();
+})();
+</script>
+{% endif %}
+</body>
+</html>

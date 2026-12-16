@@ -1,0 +1,10 @@
+# The sections of the home page, in this order. Each one is the file
+# _includes/sections/<id>.md, and its title is the section's heading and its
+# entry in the left menu.
+- { id: about,        title: "About" }
+- { id: career,       title: "Career" }
+- { id: research,     title: "Research" }
+- { id: talks,        title: "Invited talks" }
+- { id: teaching,     title: "Teaching & supervision" }
+- { id: service,      title: "Service" }
+- { id: publications, title: "Publications" }

@@ -1,0 +1,157 @@
+/* One-page prototype: plain, CV-like.
+   Colors from the research repo's palette: blues for the structure,
+   greys for text and rules. */
+
+:root {
+  --text: #333333;
+  --muted: #6b7280;
+  --rule: #d7dbe0;
+  --accent: #1254a2;   /* headings, links, the active section */
+  --dark: #2e4083;     /* name, subsection titles */
+  --serif: "Iowan Old Style", "Palatino Linotype", Palatino, "TeX Gyre Pagella", Charter, "Bitstream Charter", Georgia, serif;
+  --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --side: 14rem;
+  --gap: 3rem;
+  --max: 62rem;
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  color: var(--text);
+  background: #fff;
+  font: 16px/1.45 var(--serif);
+  -webkit-font-smoothing: antialiased;
+}
+a { color: var(--accent); text-decoration: none; }
+a:hover { text-decoration: underline; }
+
+.page {
+  max-width: var(--max);
+  margin: 0 auto;
+  padding: 0 1.5rem;
+  display: grid;
+  grid-template-columns: var(--side) minmax(0, 1fr);
+  gap: var(--gap);
+}
+
+/* Left column */
+.side {
+  position: sticky;
+  top: 0;
+  align-self: start;
+  max-height: 100vh;
+  overflow-y: auto;
+  padding: 2.25rem 0 1.5rem;
+  font-family: var(--sans);
+  font-size: 0.85rem;
+}
+.side__photo { width: 5rem; height: 5rem; object-fit: cover; border-radius: 50%; display: block; margin-bottom: 0.75rem; border: 1px solid var(--rule); }
+.side__name { font-family: var(--serif); font-size: 1.3rem; line-height: 1.2; font-weight: 600; color: var(--dark); }
+.side__role { color: var(--muted); margin-top: 0.25rem; line-height: 1.4; }
+
+.side__nav ul, .side__links { list-style: none; margin: 0; padding: 0; }
+.side__nav { margin: 1.25rem 0; }
+.side__nav a {
+  display: block;
+  padding: 0.2rem 0 0.2rem 0.75rem;
+  border-left: 2px solid var(--rule);
+  color: var(--muted);
+}
+.side__nav a:hover { color: var(--accent); text-decoration: none; }
+.side__nav a.is-active { color: var(--accent); border-left-color: var(--accent); font-weight: 600; }
+
+.side__links { line-height: 1.6; }
+.side__links li { display: inline; }
+.side__links li:not(:last-child)::after { content: " · "; color: var(--rule); }
+
+/* Main column */
+.main { padding: 2rem 0 2rem; min-width: 0; }
+.section { margin-bottom: 1.25rem; scroll-margin-top: 1rem; }
+.section + .section { border-top: 1px solid var(--rule); padding-top: 1rem; }
+h2, h3 { font-family: var(--sans); line-height: 1.3; }
+h2 { font-size: 1.25rem; font-weight: 600; margin: 0 0 0.5rem; color: var(--accent); letter-spacing: -0.005em; }
+h3 {
+  font-size: 0.72rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.09em;
+  color: var(--dark); margin: 0.9rem 0 0.15rem;
+}
+h2 + h3 { margin-top: 0; }
+h4 { font-family: var(--sans); font-size: 0.8rem; font-weight: 600; color: var(--muted); margin: 0.6rem 0 0.1rem; }
+h3 + h4 { margin-top: 0.15rem; }
+.entry-text { font-size: 0.94rem; line-height: 1.4; }
+p { margin: 0 0 0.5rem; }
+.foot { font-family: var(--sans); font-size: 0.75rem; color: var(--muted); padding-top: 0.75rem; border-top: 1px solid var(--rule); }
+
+/* Entries: year in a margin column, content beside it */
+.entry-list { margin: 0 0 0.25rem; }
+.entry {
+  display: grid;
+  grid-template-columns: 7.5rem minmax(0, 1fr);
+  gap: 1rem;
+  padding: 0.2rem 0;
+}
+.entry__years {
+  font-family: var(--sans); font-size: 0.78rem; color: var(--muted);
+  padding-top: 0.15rem; font-variant-numeric: tabular-nums;
+}
+.entry__name { font-weight: 600; }
+.entry__alt, .entry__meta { font-size: 0.92rem; line-height: 1.35; }
+/* meta details run on one line, separated by dots */
+.entry__meta span { color: var(--muted); }
+.entry__meta span:not(:last-child)::after { content: " · "; }
+.entry p { margin: 0.1rem 0 0; font-size: 0.94rem; line-height: 1.35; }
+.entry__role { font-style: italic; color: var(--muted); }
+.entry__role--main { color: var(--text); }
+/* role and name share one line: "Researcher, Fondazione Bruno Kessler" */
+.entry__role + .entry__name { display: inline; }
+.entry__role:has(+ .entry__name)::after { content: ", "; }
+.entry__logo { float: right; margin-left: 1rem; }
+.entry__logo img { width: 3rem; height: auto; }
+.entry-list--compact .entry { padding: 0.2rem 0; }
+.entry-list--compact .entry__meta span { color: var(--text); }
+.entry-list--compact .entry__alt { color: var(--muted); }
+
+/* "DOI"-style chips become plain small links */
+a.chip {
+  font-family: var(--sans); font-size: 0.72rem; font-weight: 600;
+  letter-spacing: 0.04em; margin-left: 0.25rem;
+}
+
+/* Home / about */
+.home-intro { font-size: 1.03rem; }
+.home-label {
+  font-family: var(--sans); font-size: 0.72rem; font-weight: 700; text-transform: uppercase;
+  letter-spacing: 0.09em; color: var(--dark); margin: 0.9rem 0 0.15rem;
+}
+.entry__chips .chip { display: inline; }
+.entry__chips .chip:not(:last-child)::after { content: " · "; color: var(--muted); }
+/* years of a venue (talks, committees): plain text and plain links */
+.entry .entry__chips { font-size: 0.92rem; line-height: 1.35; }
+.entry__chips a.chip { font: inherit; letter-spacing: normal; margin-left: 0; }
+.research-grid { display: grid; gap: 0.3rem; }
+.research-card__title { font-weight: 600; }
+.research-card p { margin: 0; line-height: 1.4; }
+
+/* Phones: the left column becomes a header with a sticky row of links */
+@media (max-width: 52rem) {
+  .page { display: block; padding: 0 1.1rem; }
+  /* contents: lets the nav stick to the whole page, not just the header */
+  .side { display: contents; }
+  .side__photo { width: 4rem; height: 4rem; margin-top: 1.5rem; }
+  .side__name, .side__role, .side__links { font-family: var(--sans); font-size: 0.85rem; }
+  .side__name { font-family: var(--serif); font-size: 1.3rem; }
+  .side__nav {
+    position: sticky; top: 0; z-index: 2; background: #fff;
+    margin: 1rem -1.1rem 0; padding: 0 1.1rem;
+    border-bottom: 1px solid var(--rule);
+    overflow-x: auto; white-space: nowrap;
+  }
+  .side__nav li { display: inline-block; }
+  .side__nav a { border-left: 0; border-bottom: 2px solid transparent; padding: 0.6rem 0.5rem; }
+  .side__nav a.is-active { border-bottom-color: var(--accent); }
+  .side__links { margin-top: 0.75rem; }
+  .main { padding-top: 1.5rem; }
+  .section { scroll-margin-top: 3rem; }
+  .entry, .entry-list--wide-dates .entry { grid-template-columns: 1fr; gap: 0.05rem; }
+}

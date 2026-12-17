@@ -5,7 +5,7 @@
 - { id: career,       title: "Career" }
 - { id: research,     title: "Research" }
 - { id: talks,        title: "Invited talks" }
-- { id: editorial,    title: "Editorial activity" }
+- { id: editorial,    title: "Editorial roles" }
 - { id: service,      title: "Service" }
 - { id: teaching,     title: "Teaching & supervision" }
 - { id: publications, title: "Publications" }

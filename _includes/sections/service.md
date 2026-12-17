@@ -16,7 +16,8 @@
   <div class="entry__years">AAAI</div>
   <div>
     <div class="entry__name">AAAI Conference on Artificial Intelligence</div>
-    <div class="entry__chips"><span class="chip">2023</span> <span class="chip">2024</span> <span class="chip">2025</span> <span class="chip">2026</span> <span class="chip">2026 AI Alignment track</span> <span class="chip">2027</span></div>
+    <div class="entry__chips"><span class="chip">2023</span> <span class="chip">2024</span> <span class="chip">2025</span> <span class="chip">2026</span> <span class="chip">2027</span></div>
+    <div class="entry__chips"><span class="chip">2026 AI Alignment track</span></div>
   </div>
 </div>
 
@@ -24,7 +25,7 @@
   <div class="entry__years">ECAI</div>
   <div>
     <div class="entry__name">European Conference on Artificial Intelligence</div>
-    <div class="entry__chips"><span class="chip">2024</span> <span class="chip">2025</span></div>
+    <div class="entry__chips"><span class="chip">2024</span> <span class="chip">2025</span> <span class="chip">2027</span></div>
   </div>
 </div>
 

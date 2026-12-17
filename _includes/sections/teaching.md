@@ -110,55 +110,6 @@
 
 </div>
 
-### Teaching assistant
-
-<div class="entry-list">
-
-<div class="entry">
-  <div class="entry__years">2022/2023</div>
-  <div>
-    <span class="entry__role">20 hours</span>
-    <div class="entry__name">Informatics and Bioinformatics</div>
-    <div class="entry__meta">
-      <span>Bachelor's degree in Biology, Department of Biology, University of Padova, Italy</span>
-      <span><b>Coordinator:</b> Prof. Davide Bresolin</span>
-    </div>
-  </div>
-</div>
-
-<div class="entry">
-  <div class="entry__years">2014/2015<br>2013/2014</div>
-  <div>
-    <span class="entry__role">36 hours per year</span>
-    <div class="entry__name">Database Systems Laboratory</div>
-    <div class="entry__meta">
-      <span>Bachelor's degree in Bioinformatics, Department of Computer Science, University of Verona, Italy</span>
-      <span><b>Coordinators:</b> Prof. Carlo Combi (2013/2014), Dr. Pietro Sala (2014/2015)</span>
-    </div>
-  </div>
-</div>
-
-</div>
-
-### Voluntary teaching assistance
-
-<div class="entry-list">
-
-<div class="entry">
-  <div class="entry__years">2021/2022<br>2020/2021<br>2019/2020</div>
-  <div>
-    <span class="entry__role">48 hours per year</span>
-    <div class="entry__name">Mathematics for Decisions</div>
-    <div class="entry__meta">
-      <span>Master's degree in Applied Mathematics (and in Computer Science from 2020/2021), Department of Computer Science, University of Verona, Italy</span>
-      <span><b>Coordinator:</b> Prof. Romeo Rizzi</span>
-      <span>I gave lectures on <em>Constraint Programming</em>: 4 hours in 2019/2020 and 2020/2021, 8 hours in 2021/2022</span>
-    </div>
-  </div>
-</div>
-
-</div>
-
 ### Design of new course modules
 
 <div class="entry-list">

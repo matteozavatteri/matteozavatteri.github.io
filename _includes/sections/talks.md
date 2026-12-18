@@ -8,6 +8,8 @@
     <div class="entry__alt">TEWI Colloquium series</div>
     <div class="entry__meta">
       <span>Department of Informatics-Systems, University of Klagenfurt, Austria, 15/03/2024</span>
+    </div>
+    <div class="entry__meta">
       <span><b>Host:</b> Prof. Johann Eder</span>
     </div>
   </div>

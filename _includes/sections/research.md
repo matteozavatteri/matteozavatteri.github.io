@@ -8,7 +8,7 @@
     <span class="entry__role entry__role--main">Principal Investigator</span>
     <div class="entry__name">Neuro-Symbolic AI in digital twins</div>
     <div class="entry__meta">
-      <span><b>Funding:</b> University of Padova, 40.540,54€, PNRR Young researchers call (NextGeneration EU)</span>
+      <span><b>Funding:</b> iNEST Young researchers call, 40.540,54€ (PNRR, NextGeneration EU)</span>
     </div>
   </div>
 </div>

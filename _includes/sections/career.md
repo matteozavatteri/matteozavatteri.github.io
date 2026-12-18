@@ -23,7 +23,7 @@
 <div class="entry">
   <div class="entry__years">Mar 2023 - Feb 2026</div>
   <div>
-    <span class="entry__role entry__role--main">Assistant Professor</span>
+    <span class="entry__role entry__role--main">Assistant Professor of Computer Science</span>
     <div class="entry__name">Department of Mathematics, University of Padova, Italy</div>
   </div>
 </div>
@@ -31,7 +31,7 @@
 <div class="entry">
   <div class="entry__years">Apr 2022 - Feb 2023</div>
   <div>
-    <span class="entry__role">Postdoctoral researcher</span>
+    <span class="entry__role">Postdoctoral researcher in Computer Science</span>
     <div class="entry__name">Controller synthesis for cyber-physical systems</div>
     <div class="entry__meta">
       <span>Department of Mathematics, University of Padova, Italy</span>
@@ -100,7 +100,6 @@
       <span>Department of Computer Science, University of Verona, Italy</span>
       <span><b>Advisor:</b> Prof. Luca Viganò. <b>Co-advisor:</b> Prof. Carlo Combi</span>
       <span>Full Italian scholarship</span>
-      <span>Defended on 25/05/2018</span>
     </div>
   </div>
 </div>
@@ -114,7 +113,7 @@
       <span>Curriculum: Software Engineering and Security</span>
       <span>Department of Computer Science, University of Verona, Italy</span>
       <span><b>Advisor:</b> Prof. Luca Viganò</span>
-      <span>Defended on 21/03/2013. Grade: 110/110 cum laude</span>
+      <span>Grade: 110/110 cum laude</span>
     </div>
   </div>
 </div>
@@ -127,7 +126,6 @@
     <div class="entry__meta">
       <span>Faculty of Mathematical, Physical, and Natural Sciences, University of Verona, Italy</span>
       <span><b>Advisor:</b> Prof. Luca Viganò</span>
-      <span>Defended on 19/07/2010</span>
     </div>
   </div>
 </div>

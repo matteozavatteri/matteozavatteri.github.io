@@ -8,7 +8,7 @@
   <div class="entry__years">IJCAI</div>
   <div>
     <div class="entry__name">International Joint Conference on Artificial Intelligence</div>
-    <div class="entry__chips"><span class="chip">2024</span> <span class="chip">2025</span> <span class="chip">2026 (IJCAI-ECAI)</span> <span class="chip">2027</span></div>
+    <div class="entry__chips"><span class="chip">2024</span> <span class="chip">2025</span> <span class="chip">2026</span> <span class="chip">2027</span></div>
   </div>
 </div>
 
@@ -25,7 +25,7 @@
   <div class="entry__years">ECAI</div>
   <div>
     <div class="entry__name">European Conference on Artificial Intelligence</div>
-    <div class="entry__chips"><span class="chip">2024</span> <span class="chip">2025</span> <span class="chip">2027</span></div>
+    <div class="entry__chips"><span class="chip">2024</span> <span class="chip">2025</span> <span class="chip">2026</span> <span class="chip">2027</span></div>
   </div>
 </div>
 

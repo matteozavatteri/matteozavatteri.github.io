@@ -14,7 +14,7 @@
 
   <div class="research-card">
     <div class="research-card__title">Temporal networks</div>
-    <p>Plans made of events constrained in time, with parts the planner cannot control. I study whether a plan can always be executed whatever the uncontrollable part does, and how to synthesize the strategy that executes it.</p>
+    <p>Plans made of events constrained in time, with parts the scheduler cannot control. I study whether a plan can always be executed whatever the uncontrollable part does, and how to synthesize the strategy that executes it.</p>
   </div>
 
   <div class="research-card">
